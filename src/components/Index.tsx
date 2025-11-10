@@ -85,6 +85,7 @@ export default function index() {
         onStop={handleStop}
       />
       {error && <p className="error">{error}</p>}
+      <div className="gameMessage">
       {gameState === "finished" && (
         <div className="timeRecord">
           <p>well done!</p>
@@ -92,6 +93,7 @@ export default function index() {
           <p>speed:{wps.toFixed(1)} words per minute</p>
         </div>
       )}
+      </div>
       <Highscore records={records} />
     </div>
   );

@@ -48,6 +48,10 @@ body {
     box-shadow: 0 0 4px rgba(59, 130, 246, 0.5);
 }
 
+.gameMessage {
+    min-height: 3.1rem;
+}
+
 .stopwatch {
     text-align: center;
     background: #f8fafc;

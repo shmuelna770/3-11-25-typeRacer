@@ -5,9 +5,9 @@ type TextDisplayProps = {
 
 export default function TextDisplay({targetText,typedText}:TextDisplayProps) {
   return (
-    <div>
-      <p>target text: {targetText}</p>
-      <p>typed text: {typedText}</p>
+    <div className="textDisplay">
+      <p id="target">target text: {targetText}</p>
+      <p id="typed">typed text: {typedText}</p>
     </div>
   )
 }

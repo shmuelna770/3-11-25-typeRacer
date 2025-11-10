@@ -5,12 +5,12 @@ type inputFildProps = {
 
 export default function InputFild({ value, onChange }: inputFildProps) {
   return (
-    <div>
+    <div className="inputFild">
       <input
         type="text"
         value={value}
         placeholder="type here"
-        className="inputFild"
+        className="input"
         onChange={(e) => onChange(e.target.value)}
       />
     </div>

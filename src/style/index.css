@@ -1,0 +1,160 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: f0f4f8;
+
+}
+
+#root {
+    min-width: 60vw;
+    display: flex;
+    justify-content: center;
+    border-radius: 0.5rem;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+}
+
+.title h1 {
+    color: #1e3a8a;
+    display: flex;
+    justify-content: center;
+}
+
+.textDisplay #target {
+    color: #64748b;
+    font-size: 1.2rem;
+}
+
+.textDisplay #typed {
+    color: #16a34a;
+    font-size: 1.2rem;
+}
+
+.inputFild .input {
+    display: block;
+    width: 90%;
+    height: 2rem;
+    border: 2px solid #cbd5e1;
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+}
+
+.inputFild .input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 4px rgba(59, 130, 246, 0.5);
+}
+
+.gameMessage {
+    min-height: 3.1rem;
+}
+
+.stopwatch {
+    text-align: center;
+    background: #f8fafc;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.stopwatch p {
+    color: #334155;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+}
+
+.stopwatch .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.stopwatch .buttons button {
+    color: white;
+    background-color: #3b82f6;
+    border: none;
+    height: 2.3rem;
+    width: 7rem;
+    border-radius: 0.8rem;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(59, 130, 246, 0.3);
+
+}
+
+.stopwatch button:hover {
+    cursor: pointer;
+    background-color: #2563eb;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.4);
+}
+
+.highscore {
+    margin-top: 1rem;
+    text-align: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.highscore p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.highscore ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    background-color: #f8fafc;
+
+}
+
+.highscore li {
+    background-color: #ffffff;
+    color: #334155;
+    border-bottom: 1px solid #ddd;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    margin: 0.8rem;
+}
+
+.highscore li:hover {
+    background-color: #e0f2fe;
+}
+
+.highscore li:first-child {
+    background-color: #fef3c7;
+    font-weight: bold;
+    color: #92400e;
+}
+
+.timeRecord {
+    color: #1d4ed8;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.error {
+    color: #dc2626;
+}
+
+
+@media (max-width: 600px) {
+    #root {
+        width: 90vw;
+    }
+
+    .highscore ul {
+        width: 100%;
+        font-size: 0.85rem;
+    }
+}
